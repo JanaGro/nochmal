@@ -2019,21 +2019,6 @@ jana:"#2f69b5"
 document.body.style.background =
 backgrounds[currentBoard];
 
-document
-.getElementById("eyeBtn")
-.addEventListener("click",()=>{
-
-scoreHidden=!scoreHidden;
-
-document
-.getElementById("eyeBtn")
-.textContent=
-scoreHidden ? "🙈" : "👁";
-
-update();
-
-});
-
 buildBoard();
 load();
 update();
@@ -2061,6 +2046,21 @@ document
 document
 .getElementById("menuScreen")
 .style.display="block";
+
+});
+
+document
+.getElementById("eyeBtn")
+.addEventListener("click",()=>{
+
+scoreHidden=!scoreHidden;
+
+document
+.getElementById("eyeBtn")
+.textContent=
+scoreHidden ? "🙈" : "👁";
+
+update();
 
 });
 
